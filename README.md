@@ -96,8 +96,6 @@ The dataset is imbalanced (~7% defaults), making accuracy an unreliable metric.
 
 ---
 
----
-
 ## 🚀 Future Improvements
 
 - Hyperparameter tuning (GridSearchCV)
